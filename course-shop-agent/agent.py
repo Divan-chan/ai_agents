@@ -139,7 +139,7 @@ def main():
     if mode in ("llm","json"):
         login()
     db=connect()
-    print("Учебный магазин. Для заказов укажите email в каждом сообщении. Пустая строка завершает чат.")
+    print("Магазин онлайн-курсов. Для заказов укажите email в каждом сообщении. Пустая строка завершает чат.")
     while (text:=input("Вы > ").strip()):
         result=run_agent(text,db,human,mode)
         print("Магазин >",result["answer"])

@@ -66,7 +66,7 @@ def local(text,history,basic):
 def login():
     from getpass import getpass
     if not os.getenv("LLM_API_KEY"):
-        key=getpass("Ключ учебного сервера (ввод скрыт) > ").strip()
+        key=getpass("Ключ API (ввод скрыт) > ").strip()
         if not key:
             raise SystemExit("Для автономного запуска выберите --mode local")
         os.environ["LLM_API_KEY"]=key
